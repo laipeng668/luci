@@ -47,7 +47,7 @@ msgstr "允許連接埠"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:459
 msgid "Assets dir"
-msgstr "資產目錄"
+msgstr "靜態資源目錄"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:360
 msgid "Audience OIDC tokens should contain."
@@ -123,7 +123,7 @@ msgstr "向用戶端傳送詳細錯誤"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:385
 msgid "Disable log color"
-msgstr "停用紀錄顏色"
+msgstr "停用日誌顏色"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:386
 msgid "Disable log colors when log output is console."
@@ -135,7 +135,7 @@ msgstr "已停用"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:230
 msgid "Do not update traffic when TCPMUX passthrough is enabled."
-msgstr "啟用 TCPMUX 透傳時不更新流量。"
+msgstr "啟用 TCPMUX 透傳時不修改傳輸內容。"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:234
 msgid "Domain suffix for subdomain-based HTTP/HTTPS proxies."
@@ -279,15 +279,15 @@ msgstr ""
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:1002
 msgid "Log Settings"
-msgstr "紀錄設定"
+msgstr "日誌設定"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:377
 msgid "Log level"
-msgstr "紀錄等級"
+msgstr "日誌等級"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:381
 msgid "Log max days"
-msgstr "紀錄最大天數"
+msgstr "日誌保留天數"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:373
 msgid "Log output"
@@ -299,15 +299,19 @@ msgstr "日誌輸出路徑或 console。"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:122
 msgid "Log stderr"
+msgstr "記錄標準錯誤"
+
+#: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:122
+msgid "Log stderr"
 msgstr "紀錄 stderr"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:112
 msgid "Log stdout"
-msgstr "紀錄 stdout"
+msgstr "記錄標準輸出"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:485
 msgid "Max pool count"
-msgstr "最大連線池數量"
+msgstr "最大連線池大小"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:578
 msgid "Max ports per client"
@@ -319,7 +323,7 @@ msgstr "保留日誌的最大天數。"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:486
 msgid "Maximum pool count for each proxy."
-msgstr "每個代理的最大連線池數量。"
+msgstr "每個代理的最大連線池大小。"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:579
 msgid "Maximum ports each client can use. 0 means no limit."
@@ -482,7 +486,7 @@ msgstr "執行中"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:135
 msgid "Respawn when crashed"
-msgstr "崩潰時重生"
+msgstr "崩潰時重新啟動"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:222
 msgid "Response header timeout for vhost HTTP server, in seconds."
@@ -547,7 +551,7 @@ msgstr "啟動設定"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:233
 msgid "Subdomain host"
-msgstr "子網域主機"
+msgstr "子網域後綴"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:505
 msgid "TCP keepalive"
@@ -559,7 +563,7 @@ msgstr "TCP 保活間隔。負值表示停用保活。"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:489
 msgid "TCP mux"
-msgstr "TCP 多路複用器"
+msgstr "TCP 多路複用"
 
 #: applications/luci-app-frps/htdocs/luci-static/resources/view/frps.js:501
 msgid "TCP mux keepalive interval"
